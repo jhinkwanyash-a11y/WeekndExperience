@@ -1,0 +1,71 @@
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 2.5rem;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.72) 0%, transparent 100%);
+}
+
+.logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.42em;
+  color: rgba(255, 255, 255, 0.75);
+  user-select: none;
+}
+
+.dots {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  border: none;
+  cursor: crosshair;
+  transition: all 0.3s ease;
+  position: relative;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.dot::after {
+  content: attr(data-label);
+  position: absolute;
+  bottom: calc(100% + 9px);
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'Space Mono', monospace;
+  font-size: 0.5rem;
+  color: rgba(255, 255, 255, 0.45);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.2s;
+  pointer-events: none;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.dot:hover::after { opacity: 1; }
+
+.dot:hover {
+  transform: scale(2);
+}
+
+.dot.active {
+  transform: scale(1.9);
+}
+
+@media (max-width: 700px) {
+  .dots { display: none; }
+  .nav { padding: 1rem 1.5rem; }
+}

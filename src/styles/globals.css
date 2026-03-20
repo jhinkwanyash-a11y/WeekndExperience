@@ -1,0 +1,62 @@
+/* ════════════════════════════════════════════════════════════
+   GLOBALS  —  The Weeknd Experience
+════════════════════════════════════════════════════════════ */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --era-primary: #e0e0e0;
+  --era-secondary: #2a2a2a;
+  --era-accent: #777;
+  --era-glow: rgba(220, 220, 220, 0.12);
+  --era-bg: #050505;
+  --era-border: rgba(220, 220, 220, 0.3);
+  --era-shadow: rgba(220, 220, 220, 0.15);
+  --transition-speed: 1.2s;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: 'Space Mono', monospace;
+  overflow-x: hidden;
+  cursor: crosshair;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--era-primary);
+  color: #000;
+}
+
+::-webkit-scrollbar {
+  width: 2px;
+}
+::-webkit-scrollbar-track {
+  background: #000;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 2px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font-family: inherit;
+}

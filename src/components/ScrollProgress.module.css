@@ -1,0 +1,8 @@
+.bar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 2px;
+  transition: background 1.2s ease, box-shadow 1.2s ease;
+  z-index: 200;
+}

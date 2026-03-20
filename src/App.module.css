@@ -1,0 +1,55 @@
+.app {
+  position: relative;
+  background: #000;
+  min-height: 100vh;
+}
+
+.content {
+  position: relative;
+  z-index: 10;
+  transition: opacity 0.8s ease;
+}
+
+.mode3d .content {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.hint3d {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 50;
+  text-align: center;
+  pointer-events: none;
+  animation: fadeInHint 0.6s ease forwards;
+}
+
+.hint3d span {
+  display: block;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  letter-spacing: 0.35em;
+  animation: pulseHint 3s ease infinite;
+}
+
+.hint3d small {
+  display: block;
+  margin-top: 0.7rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.55rem;
+  letter-spacing: 0.35em;
+  color: rgba(255, 255, 255, 0.25);
+  text-transform: uppercase;
+}
+
+@keyframes fadeInHint {
+  from { opacity: 0; transform: translate(-50%, -50%) scale(0.95); }
+  to   { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+
+@keyframes pulseHint {
+  0%, 100% { opacity: 0.7; }
+  50%       { opacity: 1; }
+}

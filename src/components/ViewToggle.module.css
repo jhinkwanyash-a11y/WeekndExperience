@@ -1,0 +1,27 @@
+.btn {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 100;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--toggle-border, rgba(255,255,255,0.18));
+  color: rgba(255, 255, 255, 0.5);
+  font-family: 'Space Mono', monospace;
+  font-size: 0.58rem;
+  letter-spacing: 0.22em;
+  padding: 0.7rem 1.2rem;
+  cursor: crosshair;
+  text-transform: uppercase;
+  transition: all 0.35s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.btn:hover {
+  border-color: var(--toggle-primary, #fff);
+  color: var(--toggle-primary, #fff);
+  box-shadow: 0 0 22px var(--toggle-glow, rgba(255,255,255,0.08));
+}
+.icon { font-size: 0.8rem; }
+.label { letter-spacing: 0.28em; }
